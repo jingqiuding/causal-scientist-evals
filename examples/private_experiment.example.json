@@ -1,0 +1,34 @@
+{
+  "baseline": {
+    "checkpoint": "REPLACE_WITH_SINGLE_POSTTRAINED_CHECKPOINT",
+    "base_model": "REPLACE_WITH_COMMON_BASE_MODEL_REVISION",
+    "tokenizer": "REPLACE_WITH_COMMON_TOKENIZER_REVISION",
+    "post_training": "REPLACE_WITH_BASELINE_POSTTRAINING_RUN_ID",
+    "training_manifest": "private_manifests/single.json"
+  },
+  "diverse": [
+    {
+      "checkpoint": "REPLACE_WITH_DIVERSE_CHECKPOINT_A",
+      "base_model": "REPLACE_WITH_COMMON_BASE_MODEL_REVISION",
+      "tokenizer": "REPLACE_WITH_COMMON_TOKENIZER_REVISION",
+      "post_training": "REPLACE_WITH_POSTTRAINING_RUN_A",
+      "training_manifest": "private_manifests/a.json"
+    },
+    {
+      "checkpoint": "REPLACE_WITH_DIVERSE_CHECKPOINT_B",
+      "base_model": "REPLACE_WITH_COMMON_BASE_MODEL_REVISION",
+      "tokenizer": "REPLACE_WITH_COMMON_TOKENIZER_REVISION",
+      "post_training": "REPLACE_WITH_POSTTRAINING_RUN_B",
+      "training_manifest": "private_manifests/b.json"
+    }
+  ],
+  "budget": {
+    "draft_input_tokens": 12000,
+    "draft_output_tokens": 2000,
+    "final_input_tokens": 24000,
+    "final_output_tokens": 8000
+  },
+  "settings": {"temperature": 0.7},
+  "seed": 2026,
+  "shared_readout": null
+}
